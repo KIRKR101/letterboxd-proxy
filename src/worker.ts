@@ -1,6 +1,7 @@
 export default {
     async fetch(
         request: Request,
+        env: unknown,
         ctx: ExecutionContext,
     ): Promise<Response> {
         if (request.method === "OPTIONS") {
